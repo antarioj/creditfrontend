@@ -1,0 +1,50 @@
+.processing-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.processing-card {
+  background: white;
+  border-radius: 12px;
+  padding: 4rem 3rem;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 4px solid #F5F6FA;
+  border-top: 4px solid #1A2B49;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 2rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.processing-card h2 {
+  color: #1A2B49;
+  margin-bottom: 1rem;
+  font-size: 1.75rem;
+}
+
+.processing-card p {
+  color: #333333;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.subtext {
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
